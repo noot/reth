@@ -263,7 +263,7 @@ dependencies = [
 [[package]]
 name = "alloy-evm"
 version = "0.21.2"
-source = "git+https://github.com/noot/evm?rev=c7ea94eaa1bfc0971624ccd3e6973059335cb862#c7ea94eaa1bfc0971624ccd3e6973059335cb862"
+source = "git+https://github.com/noot/evm?rev=f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e#f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e"
 dependencies = [
  "alloy-consensus",
  "alloy-eips",
@@ -379,7 +379,7 @@ dependencies = [
 [[package]]
 name = "alloy-op-evm"
 version = "0.21.2"
-source = "git+https://github.com/noot/evm?rev=c7ea94eaa1bfc0971624ccd3e6973059335cb862#c7ea94eaa1bfc0971624ccd3e6973059335cb862"
+source = "git+https://github.com/noot/evm?rev=f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e#f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e"
 dependencies = [
  "alloy-consensus",
  "alloy-eips",
