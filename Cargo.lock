@@ -11117,7 +11117,7 @@ dependencies = [
 [[package]]
 name = "revm-inspectors"
 version = "0.30.0"
-source = "git+https://github.com/noot/revm-inspectors?rev=1af65e18317c33a37492689c5b11c6ddbfe3bc51#1af65e18317c33a37492689c5b11c6ddbfe3bc51"
+source = "git+https://github.com/noot/revm-inspectors?rev=84bcd1cb78c3c9dd84ad7a50a6a9e13333704598#84bcd1cb78c3c9dd84ad7a50a6a9e13333704598"
 dependencies = [
  "alloy-primitives",
  "alloy-rpc-types-eth",

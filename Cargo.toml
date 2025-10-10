@@ -760,5 +760,6 @@ vergen-git2 = "1.0.5"
 [patch.crates-io]
 alloy-evm = { git = "https://github.com/noot/evm", rev = "f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e" }
 alloy-op-evm = { git = "https://github.com/noot/evm", rev = "f58c9c2e6397744939f8da9f0d5c4f0e5cd69d2e" }
-revm-inspectors = { git = "https://github.com/noot/revm-inspectors", rev = "1af65e18317c33a37492689c5b11c6ddbfe3bc51" }
+revm-inspectors = { git = "https://github.com/noot/revm-inspectors", rev = "84bcd1cb78c3c9dd84ad7a50a6a9e13333704598" }
+revm = { git = "https://github.com/bluealloy/revm", rev = "a9b4ea798aba62bfc4ff869147d764f4467aecd4" }
 op-revm = { git = "https://github.com/bluealloy/revm", rev = "a9b4ea798aba62bfc4ff869147d764f4467aecd4" }
